@@ -40,7 +40,7 @@
 #define N_TARGETS	5
 #define TARGET_INSET	0.12		/* отступ мишеней от края, доли экрана */
 #define SAFETY_MS	75000		/* предохранитель: снять захват и уйти */
-#define MAX_RESIDUAL	0.08		/* хуже этого — просим повторить	*/
+#define MAX_RESIDUAL	0.05		/* хуже этого — просим повторить	*/
 
 typedef struct {
 	GtkWidget	*window;
