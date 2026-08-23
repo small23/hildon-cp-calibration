@@ -1,0 +1,39 @@
+# Русский перевод калибровки экрана.
+# Формулировки взяты близко к тем, что были в штатном апплете Fremantle.
+msgid ""
+msgstr ""
+"Project-Id-Version: hildon-cp-calibration 0.1\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Language: ru\n"
+
+msgid "Touch the centre of target %u"
+msgstr "Коснитесь центра цели %u"
+
+msgid "Press any key to cancel"
+msgstr "Любая клавиша — отмена"
+
+msgid "Done"
+msgstr "Готово"
+
+msgid "Calibration timed out, nothing was changed"
+msgstr "Калибровка прервана по времени, ничего не изменено"
+
+msgid "Calibration failed. Please try again."
+msgstr "Не удалось откалибровать. Попробуйте ещё раз."
+
+msgid "Touches were too scattered. Please try again."
+msgstr "Касания легли слишком вразброс. Попробуйте ещё раз."
+
+msgid "Could not apply: %s"
+msgstr "Не удалось применить: %s"
+
+msgid "Calibrated, but could not save: %s"
+msgstr "Откалибровано, но не сохранено: %s"
+
+msgid "Screen calibration complete"
+msgstr "Калибровка экрана завершена"
+
+msgid "Cannot calibrate: %s"
+msgstr "Калибровка невозможна: %s"

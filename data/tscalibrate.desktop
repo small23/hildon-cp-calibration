@@ -1,0 +1,9 @@
+[Desktop Entry]
+Name=Screen calibration
+Name[ru]=Калибровка экрана
+Comment=Align touch input with the screen
+Comment[ru]=Совмещение касаний с изображением
+Type=HildonControlPanelPlugin
+Icon=control_calibration
+X-control-panel-plugin=libtscalibrate.so
+Categories=general

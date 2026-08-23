@@ -1,0 +1,12 @@
+*.o
+*.so
+*.mo
+*.deb
+*.buildinfo
+*.changes
+screen-calibration-apply
+debian/files
+debian/*.substvars
+debian/*.debhelper.log
+debian/.debhelper/
+debian/hildon-cp-calibration/

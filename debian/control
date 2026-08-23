@@ -1,0 +1,19 @@
+Source: hildon-cp-calibration
+Section: utils
+Priority: optional
+Maintainer: small23 <smallandy23@gmail.com>
+Build-Depends: debhelper (>= 9), pkg-config, libgtk2.0-dev, libhildon1-dev,
+ libosso-dev, hildon-control-panel-dev, libxi-dev, libx11-dev, gettext
+Standards-Version: 3.9.8
+
+Package: hildon-cp-calibration
+Architecture: any
+Depends: ${shlibs:Depends}, ${misc:Depends}, hildon-control-panel
+Description: Touchscreen calibration applet for Hildon
+ Adds "Screen calibration" to the control panel: shows five targets, works out
+ the correction from where the user actually touched, and applies it to the
+ touchscreen through XInput.
+ .
+ Maemo Leste ships a single calibration matrix for every device in a udev rule.
+ This applet stores the user's own matrix in the home directory and reapplies it
+ at session start, so it survives both reboots and updates of the system package.

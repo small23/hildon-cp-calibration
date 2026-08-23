@@ -1,0 +1,62 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) YEAR THE PACKAGE'S COPYRIGHT HOLDER
+# This file is distributed under the same license as the hildon-cp-calibration package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: hildon-cp-calibration\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-08-23 17:34+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"Language: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=CHARSET\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#: src/calibrate.c:123
+#, c-format
+msgid "Touch the centre of target %u"
+msgstr ""
+
+#: src/calibrate.c:126
+msgid "Press Escape to cancel"
+msgstr ""
+
+#: src/calibrate.c:129
+msgid "Done"
+msgstr ""
+
+#: src/calibrate.c:194
+msgid "Calibration timed out, nothing was changed"
+msgstr ""
+
+#: src/calibrate.c:208
+msgid "Calibration failed. Please try again."
+msgstr ""
+
+#: src/calibrate.c:214
+msgid "Touches were too scattered. Please try again."
+msgstr ""
+
+#: src/calibrate.c:219
+#, c-format
+msgid "Could not apply: %s"
+msgstr ""
+
+#: src/calibrate.c:230
+#, c-format
+msgid "Calibrated, but could not save: %s"
+msgstr ""
+
+#: src/calibrate.c:238
+msgid "Screen calibration complete"
+msgstr ""
+
+#: src/calibrate.c:353
+#, c-format
+msgid "Cannot calibrate: %s"
+msgstr ""
