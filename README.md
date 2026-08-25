@@ -36,3 +36,13 @@ sudo make install
 
 Build-depends: `libgtk2.0-dev libhildon1-dev libosso-dev hildon-control-panel-dev
 libxi-dev libx11-dev gettext`.
+
+## How this was written
+
+This code is AI-generated: it was written by Claude Opus 5 (Anthropic) working
+with the repository owner. Every change was built for armhf and tried on a
+Nokia N900 running Maemo Leste before it was committed.
+
+## License
+
+MIT. See [LICENSE](LICENSE).
